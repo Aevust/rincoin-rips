@@ -74,13 +74,12 @@ Communications from individuals not listed above, even when claiming Core Team a
 ## Canonical Sources
 
 - **Official RIPs**: [rips.rincoin.org](https://rips.rincoin.org)
-- **Core Repository (canonical)**: [github.com/Rin-coin/rincoin](https://github.com/Rin-coin/rincoin)
-- **Core Repository (development and staging)**: [github.com/rincoin-core/rincoin](https://github.com/rincoin-core/rincoin)
+- **Core Repository (canonical)**: [git.rincoin.org/rincoin-core/rincoin](https://git.rincoin.org/rincoin-core/rincoin), currently hosted at [github.com/rincoin-core/rincoin](https://github.com/rincoin-core/rincoin)
 - **RIPs Repository (canonical)**: [github.com/Aevust/rincoin-rips](https://github.com/Aevust/rincoin-rips)
 - **Governance framework**: [GOVERNANCE.md](https://github.com/Aevust/rincoin-rips/blob/main/GOVERNANCE.md)
 - **RIP process**: [RIP-0001](https://github.com/Aevust/rincoin-rips/blob/main/rip-0001/rip-0001.md)
 
-The staging repository carries no governance authority of its own; changes reach the canonical Core repository only as reviewed pull requests.
+The canonical Core repository is the official Rincoin Core repository to which [GOVERNANCE.md §Change Submission Discipline and Emergency Exception](GOVERNANCE.md#change-submission-discipline-and-emergency-exception) applies. A Rincoin Core release is identified by its signature with a key listed in this document, not by the repository or the address it is downloaded from. Rincoin Core v1.1.0 was first published at github.com/Rin-coin/rincoin; its signed tag and its files are the same in the canonical Core repository.
 
 ---
 
