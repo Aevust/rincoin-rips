@@ -1,5 +1,8 @@
 # Security Policy
 
+> [!IMPORTANT]
+> **Frozen.** Maintenance of Rincoin Classic ends on 2026-12-24, and this repository is archived (read-only) on that date. Rincoin Core receives no further releases, including security fixes, so a vulnerability report will not lead to a fix. The rest of this file is kept as a record of the policy as it stood before the freeze. The key `ED20 B635 4EE4 526D 01F8 3B53 8B6E 3BF4 5C71 4ECA` still verifies the releases and documents it signed.
+
 ## Official Rincoin Core Team
 
 The following individuals are the current Core Role holders of the Rincoin protocol. **Only individuals listed here are authorized to represent the Rincoin Core Team.** Current role assignments are maintained in [`governance/core-role.md`](governance/core-role.md); this table is the authoritative record of their verification keys.
